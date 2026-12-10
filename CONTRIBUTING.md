@@ -390,13 +390,18 @@ The following sections provide guidelines to create extensions within OASF.
 
 In order to reserve an ID space, and make your extension public, add a unique
 identifier & a unique name for your extension in the OASF Extensions Registry
-[here](https://github.com/agntcy/oasf/blob/main/schema/extensions.md).
+[here](https://github.com/agntcy/oasf/blob/main/schema/extensions.md), by pull
+request, before publishing the extension.
 This is done to avoid collisions with core or other extension schemas.
-For example, a new sample extension would have a row in the table as follows:
 
-| **Caption**   | **Name** | **UID** | **Notes**                         |
-| ------------- | -------- | ------- | --------------------------------- |
-| New Extension | new_ex   | 123     | The development schema extensions |
+Extensions allocate downwards from 999: use the next unused uid below the
+lowest one already listed. The registry explains the rule and its floor of 100.
+A new extension adds a row like this one, where `900` stands in for the uid the
+rule gives you:
+
+| **Caption**   | **Name** | **UID** | **Notes**                     | **Repository** |
+| ------------- | -------- | ------- | ----------------------------- | -------------- |
+| New Extension | new_ex   | 900     | What the extension is for     |                |
 
 ### Create Your Extension's Subdirectory
 
@@ -409,7 +414,7 @@ For example:
 {
   "caption": "New Extension",
   "name": "new_ex",
-  "uid": 123,
+  "uid": 900,
   "version": "0.0.0"
 }
 ```
@@ -432,7 +437,28 @@ on what type of extension is desired:
 
 **Note:** Categories are no longer defined in separate category files. Instead,
 mark any class as a category by adding `"category": true` to its JSON file.
-Categories can be nested at any level by having one category extend another.
+Categories can be nested by having one category extend another.
+
+In an extension, keep the taxonomy to two levels: a category, then its classes.
+An extension class identifier is `(extension_uid * 100 + category_uid) * 100 +
+class_uid`, where `category_uid` is the class's immediate parent category only,
+so any higher levels drop out. If two sub-categories under different top-level
+categories share a uid, their classes get the same identifier, the server
+resolves that identifier to only one of them, and nothing reports an error.
+
+The [example extension](schema/test/extensions/example/README.md) explains the
+other rules an extension has to follow:
+
+- References between entities of the same extension carry the extension prefix
+  (`extends: "new_ex/my_category"`). References to core entities do not.
+- Every class needs a category, modules included.
+- A module's payload object needs a self-typed dictionary entry.
+
+Metaschema validation (`task test:schema`) does not catch a broken extension
+reference or a missing category. To check an extension, load it into
+[`oasf-server`](https://github.com/agntcy/oasf-server) with `SCHEMA_EXTENSION`
+set to the directory that contains it. Then confirm that each class resolves
+with its category and the identifier you expect.
 
 ## Reporting Issues
 
