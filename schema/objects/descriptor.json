@@ -1,15 +1,11 @@
 {
   "caption": "Descriptor",
-  "description": "OCI-like descriptor for module artifacts, including metadata and optional embedded payload.",
+  "description": "OCI-like descriptor for module artifacts, including metadata and an optional embedded or linked payload.",
   "extends": "object",
   "name": "descriptor",
   "constraints": {
     "at_least_one": [
       "urls",
-      "data",
-      "json"
-    ],
-    "just_one": [
       "data",
       "json"
     ]
@@ -27,27 +23,27 @@
     },
     "size": {
       "caption": "Size",
-      "description": "Size of the decoded artifact payload in bytes.",
+      "description": "Size of the decoded artifact payload in bytes, whether it is embedded or linked.",
       "requirement": "required"
     },
     "digest": {
       "caption": "Digest",
-      "description": "Digest of the decoded artifact payload.",
+      "description": "Digest of the decoded artifact payload, whether it is embedded or linked.",
       "requirement": "required"
     },
     "urls": {
       "caption": "URLs",
-      "description": "Optional list of locations where the artifact can be downloaded from.",
+      "description": "Optional list of locations where the artifact can be downloaded. Each entry is either a URL that serves the payload bytes or an OCI image manifest URL (https://<registry>/v2/<repository>/manifests/<digest>) whose layers include one with this descriptor's digest. Consumers MUST verify the digest and size before using a linked payload.",
       "requirement": "optional"
     },
     "data": {
       "caption": "Data",
-      "description": "Optional base64-encoded artifact payload.",
+      "description": "Optional base64-encoded artifact payload. At most one of data and json should be present.",
       "requirement": "optional"
     },
     "json": {
       "caption": "JSON Data",
-      "description": "Optional JSON payload for local tooling use.",
+      "description": "Optional JSON payload for local tooling use. At most one of data and json should be present.",
       "requirement": "optional"
     }
   }
