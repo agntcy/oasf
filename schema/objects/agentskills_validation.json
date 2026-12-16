@@ -28,12 +28,6 @@
       "description": "Indicates whether SKILL.md passed validation against the standard.",
       "requirement": "required"
     },
-    "artifacts_valid": {
-      "reference": "agentskills_artifacts_valid",
-      "caption": "Artifacts Valid",
-      "description": "Indicates whether referenced artifacts passed integrity and presence checks.",
-      "requirement": "optional"
-    },
     "validation_errors": {
       "reference": "agentskills_validation_errors",
       "caption": "Validation Errors",

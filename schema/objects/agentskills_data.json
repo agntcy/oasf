@@ -34,12 +34,6 @@
       "description": "Capabilities exposed by the skill.",
       "requirement": "optional"
     },
-    "artifacts": {
-      "reference": "agentskills_artifacts",
-      "caption": "Artifacts",
-      "description": "Referenced artifacts used by the skill (scripts, references, assets, and templates).",
-      "requirement": "optional"
-    },
     "validation": {
       "reference": "agentskills_validation",
       "caption": "Validation",

@@ -10,6 +10,11 @@
       "caption": "Data",
       "description": "Data supported by the agent for MCP.",
       "requirement": "required"
+    },
+    "artifact": {
+      "caption": "Artifact",
+      "description": "The MCP server definition (for example a registry <code>server.json</code>). An embedded definition goes in <code>artifact.data</code>; a published one goes in <code>artifact.urls</code>. <code>data</code> only indexes the server.",
+      "requirement": "required"
     }
   }
 }

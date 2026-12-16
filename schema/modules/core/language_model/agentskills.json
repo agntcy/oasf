@@ -10,6 +10,11 @@
       "caption": "Data",
       "description": "Data supported by the agent for Language Model Agent Skills.",
       "requirement": "required"
+    },
+    "artifact": {
+      "caption": "Artifact",
+      "description": "The skill: a SKILL.md (<code>application/agent-skills+md</code>) or a gzip bundle (<code>application/agent-skills+gzip</code>). An embedded skill goes in <code>artifact.data</code>; a published one goes in <code>artifact.urls</code>. <code>data</code> only indexes the skill.",
+      "requirement": "required"
     }
   },
   "references": [
