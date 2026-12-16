@@ -33,7 +33,7 @@
     },
     "urls": {
       "caption": "URLs",
-      "description": "Optional list of locations where the artifact can be downloaded. Each entry is either a URL that serves the payload bytes or an OCI image manifest URL (https://<registry>/v2/<repository>/manifests/<digest>) whose layers include one with this descriptor's digest. Consumers MUST verify the digest and size before using a linked payload.",
+      "description": "Optional list of locations where the artifact can be downloaded.",
       "requirement": "optional"
     },
     "data": {
