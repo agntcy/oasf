@@ -526,6 +526,12 @@
       "is_enum": true,
       "is_array": true
     },
+    "entry_digests": {
+      "caption": "Entry Digests",
+      "description": "Digests of the catalog's entries (algorithm:hex), so the catalog can be found by an artifact it lists.",
+      "type": "string_t",
+      "is_array": true
+    },
     "env_deps": {
       "caption": "Values for Dependencies",
       "description": "List of environment variable values to be set for the agent dependencies.",
