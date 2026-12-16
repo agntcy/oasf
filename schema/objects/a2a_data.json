@@ -25,6 +25,16 @@
       "caption": "Card Schema Version",
       "description": "Version of the A2A card schema used for the card_data.",
       "requirement": "required"
+    },
+    "url": {
+      "caption": "URL",
+      "description": "The agent's primary endpoint URL, from the card.",
+      "requirement": "recommended"
+    },
+    "supported_protocols": {
+      "caption": "Supported Protocols",
+      "description": "A2A protocol bindings the agent serves, such as JSONRPC, GRPC and HTTP+JSON, from the card.",
+      "requirement": "recommended"
     }
   }
 }

@@ -846,6 +846,12 @@
       "is_enum": true,
       "is_array": true
     },
+    "supported_protocols": {
+      "caption": "Supported Protocols",
+      "description": "Names of the protocol bindings an agent serves, such as JSONRPC, GRPC and HTTP+JSON.",
+      "type": "string_t",
+      "is_array": true
+    },
     "title": {
       "caption": "Title",
       "description": "A human-friendly title for the object.",
