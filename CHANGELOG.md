@@ -22,7 +22,11 @@ omitted. Security fixes appear under **Fixed** or **Dependencies**.
 
 ## Unreleased
 
-[Compare with v1.1.1](https://github.com/agntcy/oasf/compare/v1.1.1...main)
+[Compare with v1.2.0](https://github.com/agntcy/oasf/compare/v1.2.0...main)
+
+## [v1.2.0](https://github.com/agntcy/oasf/releases/tag/v1.2.0) - 2026-12-17
+
+[Compare with v1.1.1](https://github.com/agntcy/oasf/compare/v1.1.1...v1.2.0)
 
 ### Removed
 
@@ -31,30 +35,55 @@ omitted. Security fixes appear under **Fixed** or **Dependencies**.
 ### Added
 
 - **ci:** add openssf scoreboard ([#497](https://github.com/agntcy/oasf/pull/497))
+- **schema:** add a discovery extension object for skills and domains ([#550](https://github.com/agntcy/oasf/pull/550))
 - **schema:** add a reference example extension ([#489](https://github.com/agntcy/oasf/pull/489))
+- **schema:** add agent_evidence extension for pointing a record at signed evidence ([#561](https://github.com/agntcy/oasf/pull/561))
+- **schema:** add ai-catalog module ([#565](https://github.com/agntcy/oasf/pull/565))
 - **schema:** publish each schema as a data-only `ghcr.io/agntcy/oasf-schema` image for oasf-server to mount ([#544](https://github.com/agntcy/oasf/issues/544))
+- allow linked module artifacts ([#569](https://github.com/agntcy/oasf/pull/569))
+- index the A2A card's url and supported protocols ([#573](https://github.com/agntcy/oasf/pull/573))
+- index the digests of an AI Catalog's entries ([#574](https://github.com/agntcy/oasf/pull/574))
+
+### Changed
+
+- **BREAKING** keep module payloads only in module.artifact ([#572](https://github.com/agntcy/oasf/pull/572))
 
 ### Fixed
 
+- **api:** support scoped object validation and translation ([#512](https://github.com/agntcy/oasf/pull/512))
 - **ci:** scope image cleanup packages token to the job ([#499](https://github.com/agntcy/oasf/pull/499))
+- **schema:** enforce a floor on extension uids ([#494](https://github.com/agntcy/oasf/pull/494))
 - **schema:** validate extension files against their entity metaschema ([#488](https://github.com/agntcy/oasf/pull/488))
+- **server:** bump alpine runtime image for openssl CVEs ([#523](https://github.com/agntcy/oasf/pull/523))
+- **server:** escape the name echoed in 404 responses ([#527](https://github.com/agntcy/oasf/pull/527))
+- **server:** escape the swagger document embedded in the UI page ([#525](https://github.com/agntcy/oasf/pull/525))
+- **server:** keep constraint members out of the exported required list ([#553](https://github.com/agntcy/oasf/pull/553))
 - **server:** stop converting request-supplied names to new atoms ([#508](https://github.com/agntcy/oasf/pull/508))
+- **server:** stop the released image from serving the example extension ([#552](https://github.com/agntcy/oasf/pull/552))
 
 ### Documentation
 
+- **ci:** add a CHANGELOG to the repository root ([#520](https://github.com/agntcy/oasf/pull/520))
 - **ci:** add openssf best practices badge ([#515](https://github.com/agntcy/oasf/pull/515))
+- link the server split announcement ([#562](https://github.com/agntcy/oasf/pull/562))
+- reserve the caaf extension name and uid 996 ([#492](https://github.com/agntcy/oasf/pull/492))
 
 ### Dependencies
 
 - **ci:** update go test module dependencies for security advisories ([#504](https://github.com/agntcy/oasf/pull/504))
+- **deps:** bump golang.org/x/net and Go toolchain in test modules ([#564](https://github.com/agntcy/oasf/pull/564))
 - **server:** update elixir dependencies for security advisories ([#506](https://github.com/agntcy/oasf/pull/506))
 
 ### Internal
 
 - **ci:** pin remaining unpinned dependencies by hash ([#503](https://github.com/agntcy/oasf/pull/503))
+- **ci:** point the latest tag at the image built from main ([#531](https://github.com/agntcy/oasf/pull/531))
+- **ci:** publish an image from main and scan it instead of the release ([#529](https://github.com/agntcy/oasf/pull/529))
 - **ci:** replace taskfile install with official action ([#483](https://github.com/agntcy/oasf/pull/483))
 - **ci:** scan elixir with sobelow and workflows with codeql ([#514](https://github.com/agntcy/oasf/pull/514))
+- **ci:** sign the server image and attest build provenance ([#521](https://github.com/agntcy/oasf/pull/521))
 - **server:** add property-based tests for the validator and translator ([#511](https://github.com/agntcy/oasf/pull/511))
+- drop the schema scope and make the PR title scope optional ([#570](https://github.com/agntcy/oasf/pull/570))
 
 ## [v1.1.1](https://github.com/agntcy/oasf/releases/tag/v1.1.1) - 2026-07-21
 
