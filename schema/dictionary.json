@@ -3,18 +3,9 @@
   "description": "The Attribute Dictionary defines attributes and includes references to the classes and objects in which they are used.",
   "name": "dictionary",
   "attributes": {
-    "a2a_card_data": {
-      "caption": "A2A Agent Card Data",
-      "description": "Content of the A2A card in JSON format.",
-      "@deprecated": {
-        "message": "Inline A2A card payload is deprecated, please use module.artifact instead.",
-        "since": "1.0.0"
-      },
-      "type": "json_t"
-    },
     "a2a_card_schema_version": {
       "caption": "Card Schema Version",
-      "description": "Version of the A2A card schema used for the card_data.",
+      "description": "Version of the A2A card schema of the module's artifact.",
       "type": "string_t"
     },
     "a2a_data": {
@@ -190,47 +181,6 @@
       "type": "string_t",
       "is_array": true
     },
-    "agentskills_artifact_hash": {
-      "caption": "Artifact Hash",
-      "description": "Integrity hash associated with a skill artifact.",
-      "type": "file_hash_t"
-    },
-    "agentskills_artifact_type": {
-      "caption": "Artifact Type",
-      "description": "Artifact type referenced by a skill package.",
-      "type": "string_t",
-      "enum": {
-        "script": {
-          "caption": "Script"
-        },
-        "reference": {
-          "caption": "Reference"
-        },
-        "asset": {
-          "caption": "Asset"
-        },
-        "template": {
-          "caption": "Template"
-        },
-        "workflow": {
-          "caption": "Workflow"
-        },
-        "other": {
-          "caption": "Other"
-        }
-      }
-    },
-    "agentskills_artifacts": {
-      "caption": "Artifacts",
-      "description": "Referenced artifacts used by the skill.",
-      "type": "agentskills_artifact",
-      "is_array": true
-    },
-    "agentskills_artifacts_valid": {
-      "caption": "Artifacts Valid",
-      "description": "Indicates whether referenced artifacts passed validation checks.",
-      "type": "boolean_t"
-    },
     "agentskills_capabilities": {
       "caption": "Capabilities",
       "description": "Capabilities exposed by the skill.",
@@ -301,7 +251,7 @@
     },
     "agentskills_validation": {
       "caption": "Validation",
-      "description": "Validation details for SKILL.md and referenced artifacts.",
+      "description": "Validation details for SKILL.md.",
       "type": "agentskills_validation"
     },
     "agentskills_validation_errors": {
@@ -342,7 +292,7 @@
     },
     "agentskills_validator": {
       "caption": "Validator",
-      "description": "Validator implementation used to evaluate SKILL.md and artifacts.",
+      "description": "Validator implementation used to evaluate SKILL.md.",
       "type": "string_t"
     },
     "agentspec_communication_protocol": {
@@ -650,20 +600,6 @@
       "caption": "MCP Data",
       "description": "Data supported by the agent for MCP.",
       "type": "mcp_data"
-    },
-    "mcp_original_data": {
-      "caption": "Original MCP Data",
-      "description": "The complete original MCP server JSON data structure for full fidelity storage.",
-      "@deprecated": {
-        "message": "Inline original MCP payload is deprecated, please use module.artifact instead.",
-        "since": "1.0.0"
-      },
-      "type": "json_t"
-    },
-    "mcp_original_server_data": {
-      "caption": "Original Server Data",
-      "description": "The original server.json data structure from MCP Registry.",
-      "type": "json_t"
     },
     "mcp_server_connections": {
       "caption": "MCP Server Connections",
