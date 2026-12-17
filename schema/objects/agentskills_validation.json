@@ -1,6 +1,6 @@
 {
   "caption": "Agent Skill Validation",
-  "description": "Validation status and details for SKILL.md and referenced artifacts.",
+  "description": "Validation status and details for SKILL.md.",
   "extends": "object",
   "name": "agentskills_validation",
   "attributes": {

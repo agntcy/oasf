@@ -16,5 +16,11 @@
       "description": "The A2A agent card, with <code>media_type</code> <code>application/a2a-agent-card+json</code>. An embedded card goes in <code>artifact.data</code>; a published one goes in <code>artifact.urls</code>. <code>data</code> only indexes the card.",
       "requirement": "required"
     }
-  }
+  },
+  "references": [
+    {
+      "description": "A2A AgentCard Proto Message",
+      "url": "https://github.com/a2aproject/A2A/blob/v0.3.0/specification/grpc/a2a.proto"
+    }
+  ]
 }
