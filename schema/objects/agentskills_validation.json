@@ -1,6 +1,6 @@
 {
   "caption": "Agent Skill Validation",
-  "description": "Validation status and details for SKILL.md and referenced artifacts.",
+  "description": "Validation status and details for SKILL.md.",
   "extends": "object",
   "name": "agentskills_validation",
   "attributes": {
@@ -27,12 +27,6 @@
       "caption": "SKILL.md Valid",
       "description": "Indicates whether SKILL.md passed validation against the standard.",
       "requirement": "required"
-    },
-    "artifacts_valid": {
-      "reference": "agentskills_artifacts_valid",
-      "caption": "Artifacts Valid",
-      "description": "Indicates whether referenced artifacts passed integrity and presence checks.",
-      "requirement": "optional"
     },
     "validation_errors": {
       "reference": "agentskills_validation_errors",

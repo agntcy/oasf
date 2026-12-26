@@ -12,6 +12,7 @@ This repository contains the protocol definitions and language stubs for the
 | v0.8.0         | types/v1alpha2 |
 | v1.0.0         | types/v1       |
 | v1.1.0         | types/v1       |
+| v1.2.0         | types/v1       |
 ```
 
 The schema versions that each [oasf-server](https://github.com/agntcy/oasf-server)

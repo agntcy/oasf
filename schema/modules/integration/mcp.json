@@ -10,6 +10,17 @@
       "caption": "Data",
       "description": "Data supported by the agent for MCP.",
       "requirement": "required"
+    },
+    "artifact": {
+      "caption": "Artifact",
+      "description": "The MCP server definition: a registry <code>server.json</code>, with <code>media_type</code> <code>application/mcp-server+json</code>, or an MCP Server Card, with <code>media_type</code> <code>application/mcp-server-card+json</code>. An embedded definition goes in <code>artifact.data</code>; a published one goes in <code>artifact.urls</code>. <code>data</code> only indexes the server.",
+      "requirement": "required"
     }
-  }
+  },
+  "references": [
+    {
+      "description": "MCP Server Schema",
+      "url": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json"
+    }
+  ]
 }

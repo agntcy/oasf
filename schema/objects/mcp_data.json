@@ -1,6 +1,6 @@
 {
   "caption": "MCP Data",
-  "description": "Data for the MCP record module. Represents one MCP server with its capabilities and deployment options.",
+  "description": "Indexing data for the MCP record module: one MCP server with its capabilities and deployment options. The server definition itself is the module's <code>artifact</code>, not part of this data.",
   "extends": "module_data",
   "name": "mcp_data",
   "attributes": {
@@ -37,22 +37,6 @@
       "caption": "Server Connections",
       "description": "List of connection configurations for accessing this server (local packages or remote endpoints).",
       "requirement": "required"
-    },
-    "mcp_data": {
-      "reference": "mcp_original_data",
-      "caption": "Original MCP Data",
-      "description": "The complete original MCP server JSON data structure for full fidelity storage.",
-      "@deprecated": {
-        "message": "Inline original MCP payload is deprecated, please use module.artifact instead.",
-        "since": "1.0.0"
-      },
-      "requirement": "optional",
-      "references": [
-        {
-          "description": "MCP Server Schema",
-          "url": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json"
-        }
-      ]
     }
   }
 }

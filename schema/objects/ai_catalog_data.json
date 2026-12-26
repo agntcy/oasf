@@ -9,6 +9,11 @@
       "caption": "Spec Version",
       "description": "Version of the AI Catalog specification the document conforms to. For example: <code>1.0</code>.",
       "requirement": "required"
+    },
+    "entry_digests": {
+      "caption": "Entry Digests",
+      "description": "Digests of the catalog's entries (algorithm:hex), so the catalog can be found by an artifact it lists.",
+      "requirement": "recommended"
     }
   },
   "references": [

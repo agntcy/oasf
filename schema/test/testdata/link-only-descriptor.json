@@ -1,0 +1,8 @@
+{
+  "media_type": "application/agent-skills+gzip",
+  "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "size": 183500800,
+  "urls": [
+    "https://ghcr.io/v2/acme/skills/my-skill/manifests/sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  ]
+}

@@ -11,7 +11,7 @@
 #   the base is a static busybox rather than scratch;
 # - as an image volume with `subPath: schema`, where nothing in it runs.
 
-ARG base_image=busybox:1.37.0-musl@sha256:5cec3fc171c87218698e85a52af7087de727372aae264a787b8112901a5b0092
+ARG base_image=busybox:1.38.0-musl@sha256:d08c8fa1bd2ff48a2e28bab531d5076edf66eed42730a526557206210ebe529c
 
 FROM ${base_image}
 
