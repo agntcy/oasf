@@ -20,3 +20,4 @@ The floor of 100 is therefore a reciprocal commitment: extensions stay at or abo
 | Example     | example | **998** | Reference extension demonstrating the mechanism      | [schema/test/extensions/example](test/extensions/example/) |
 | Probity AI  | probityai | **997** | Pointers from a record to signed evidence statements | [probityai/agent-evidence-vectors](https://github.com/probityai/agent-evidence-vectors/tree/main/integrations/oasf/probityai) |
 | Clinical Agent Assurance | caaf | **996** | Clinical agent assurance: PHI handling, FHIR scopes, autonomy tier, human checkpoints | |
+| Knowledge-Augmented Systems | kas | **995** | Capability profile for systems that use external knowledge: operations performed, governance controls, evaluation discipline | |
